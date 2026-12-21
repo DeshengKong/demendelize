@@ -2,6 +2,7 @@
 
 **Orthogonal joint risk modeling, closed-form paired summary-statistic inference, fast nonparametric paired DeLong ROC testing, and multi-component pleiotropy control for genetically adjusted biomarkers**
 
+[![CI](https://github.com/DeshengKong/demendelize/actions/workflows/ci.yml/badge.svg)](https://github.com/DeshengKong/demendelize/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python >=3.9](https://img.shields.io/badge/Python-%3E%3D3.9-3776AB.svg)](pyproject.toml)
 
